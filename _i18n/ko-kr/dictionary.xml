@@ -834,7 +834,6 @@
   <block id="26d40bd113f37177261b00ebc25b0a8d" category="paragraph">예(9.8)</block>
   <block id="e1b00cf1bcb2d955314fe2ef4af8274c" category="paragraph">예(9.7)</block>
   <block id="566f46b059c4de391cee99ce8136e76b" category="paragraph">예(9.6 및 9.4)</block>
-  <block id="7fca9982db840b682ff1fa91de6f4d50" category="paragraph">예(9.5)</block>
   <block id="fcd381c940dd826de21615b02a93e5ac" category="paragraph">예(9.4)</block>
   <block id="972aed38f4a8421387e44e9f84512a50" category="paragraph">예(9.3)</block>
   <block id="ff9810a447cf239493544dc7cacf0d8b" category="paragraph">예(9.2)</block>
@@ -877,8 +876,6 @@
   <block id="b157fc40cc8a93b02f24b6090bc14033" category="list-text">MetroCluster IP 구성에 대한 IPv6 지원을 추가합니다.</block>
   <block id="46837ff5597d19a05270b6ca1fa2a504" category="list-text">fapolicyd에 대한 지원을 추가합니다.</block>
   <block id="c8ac2fa8a1351efab1af118900283acf" category="list-text">기본 Python 버전을 Python 3.9에서 Python 3.12로 업그레이드합니다.</block>
-  <block id="118ed9268d9cd782d2d31ba313aad13c" category="list-text">권장 사항: 9.5, 9.4, 9.2, 9.0, 8.10, 8.8.</block>
-  <block id="7e63e98b1c2bb4da8e19cd22fbcf38f8" category="list-text">Rocky Linux 9.5 및 8.10을 지원합니다.</block>
   <block id="77f43b2671d5490ff8fb4ca358c08f3c" category="list-text">코드 서명 검증을 위한 새로운 인증서를 추가합니다.</block>
   <block id="427ed2152eb68669767965c6995623ff" category="list-text"><block ref="88e57dba5ad35a846f8226c98dea04cb" prefix=" " category="inline-code"></block> 플래그를 사용하여 코드 서명 검사를 건너뛸 수 있도록 지원을 추가했습니다.</block>
   <block id="b54bfd24b58f39cbae9ccbfeb57b4a52" category="list-text">설치 프로그램은 만료된 코드 서명 인증서를 감지하면 경고를 표시합니다.</block>
@@ -1019,4 +1016,5 @@
   <block id="095fd0c0dfcdda2b0da41ce38023a276" category="list-text">호환 가능: 8.9, 8.7, 8.6, 8.5 및 8.4.</block>
   <block id="47fefe69a20af50fd734f829a6c594fd" category="list-text">권장: 9.4, 9.2, 9.0, 8.10 및 8.8.</block>
   <block id="462e7200dd50a7aa434555788b549c95" category="sidebar">기존 CA 인증서의 일반 이름으로 전환하세요</block>
+  <block id="f97b86cd19581dece02910a65217f086" category="list-text">Rocky Linux 8.10을 지원합니다.</block>
 </blocks>

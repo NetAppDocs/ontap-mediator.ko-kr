@@ -124,11 +124,6 @@ openssl ocsp -issuer csc-prod-chain-ONTAP-Mediator.pem -CAfile csc-prod-chain-ON
 
 . 로컬 호스트에 대해 CSC의 신뢰 체인 및 만료 날짜를 확인하십시오:
 +
-[source, cli]
-----
-openssl verify
-----
-+
 
 NOTE: PATH에 있는  `openssl` 버전에는 유효한  `cert.pem`(자체 서명되지 않음)가 있어야 합니다.
 
@@ -165,11 +160,6 @@ openssl ts -verify -data ontap-mediator-1.13.0 -in ontap-mediator-1.13.0.tsr -CA
 NOTE: `.tsr` 파일에는 설치 프로그램 및 코드 서명과 관련된 타임스탬프 응답이 포함되어 있습니다. 처리 과정에서 타임스탬프에 TSA의 유효한 서명이 있는지, 그리고 입력 파일이 변경되지 않았는지 확인합니다. 사용자의 컴퓨터는 로컬에서 검증을 수행합니다. TSA 서버에 액세스할 필요가 없습니다.
 
 . 서명을 키와 대조하여 확인합니다:
-+
-[source, cli]
-----
-openssl -dgst -verify
-----
 +
 [source, cli]
 ----
